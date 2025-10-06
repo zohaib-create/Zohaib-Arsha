@@ -1,0 +1,145 @@
+:root {
+  --main-: rgb(55, 81, 126);
+}
+.hero {
+  background: var(--main-);
+  color: white;
+}
+.hero a {
+  color: white !important;
+}
+.dropdown-menu a {
+  color: black !important;
+}
+
+.text-color {
+  color: var(--main-) !important;
+}
+.left {
+  margin-left: 25px;
+}
+.gray {
+  height: 1px;
+  width: 175px;
+  background-color: gray;
+  margin: 17px auto;
+  position: relative;
+}
+.blue {
+  background-color: #47b2e4;
+  width: 50%;
+  height: 3px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.color {
+  background: #f5f6f8;
+}
+.btn {
+  font-size: 16px;
+  font-weight: 600;
+}
+.size {
+  font-size: 14px;
+}
+.about-us {
+  color: #444444 !important;
+}
+.bar {
+  height: 10px;
+}
+.service {
+  background: #f5f6f8;
+}
+.zohaib {
+  background-color: #37517e;
+}
+.up {
+  transition: transform 0.5s ease;
+}
+
+.up:hover {
+  transform: translateY(-13px);
+}
+.up h5:hover {
+  color: cyan;
+  transition: color 0.3s ease;
+}
+.number {
+  position: absolute;
+  top: 187px;
+  left: 33px;
+}
+
+.abs {
+  position: relative;
+}
+.service-card h5 {
+  transition: all 0.3s linear;
+}
+.service-card:hover h5 {
+  color: cyan !important;
+}
+/* .work-card {
+  overflow: hidden;
+} */
+.work-card img {
+  transition: all 0.3s linear;
+}
+.work-card:hover img {
+  transform: scale(1.1);
+}
+.left {
+  transition: all 0.5s linear;
+}
+.work-card:hover .left {
+  transform: translateY(-21px);
+}
+
+.animate {
+  animation: img 5s ease-in-out infinite alternate;
+}
+.image-section {
+  background: linear-gradient(
+      to right,
+      rgba(55, 81, 126, 0.5),
+      rgba(55, 81, 126, 0.7)
+    ),
+    url("https://bootstrapmade.com/content/demo/Arsha/assets/img/bg/bg-8.webp");
+}
+.image-animate {
+  overflow: hidden;
+}
+.image-overlay {
+  transition: all 0.5s;
+  opacity: 0.8;
+}
+.image-animate:hover .image-overlay {
+  transform: translateY(-85px);
+}
+.employee {
+  transition: all 0.2s linear;
+}
+.employee:hover {
+  transform: translateY(-10px);
+}
+
+@keyframes img {
+  0% {
+    transform: translate(0px);
+  }
+  25% {
+    transform: translateY(10px);
+  }
+  /* 50% {
+    transform: translateY(0px);
+  } */
+  75% {
+    transform: translateY(-7px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
